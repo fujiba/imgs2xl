@@ -39,3 +39,6 @@ dev = [
     "nuitka>=2.3",
     "imageio",
 ]
+test = [
+    "pytest>=9.2.0",
+]
